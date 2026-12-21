@@ -21,9 +21,10 @@ export default {
         earth: '#493021',
       },
       fontFamily: {
-        serif: ['"Cormorant Garamond"', '"Playfair Display"', 'Georgia', 'serif'],
-        display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-        sans: ['Manrope', 'system-ui', '-apple-system', 'sans-serif'],
+        serif: ['"Cormorant Garamond"', 'Lora', 'Georgia', 'serif'],
+        display: ['"Cormorant Garamond"', 'Lora', 'Georgia', 'serif'],
+        numeric: ['Lora', 'Poppins', 'Georgia', 'serif'],
+        sans: ['Poppins', 'system-ui', '-apple-system', 'sans-serif'],
       },
       letterSpacing: {
         editorial: '0.18em',

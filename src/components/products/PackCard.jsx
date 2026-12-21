@@ -45,7 +45,7 @@ export function PackCard({ pack, onSelectDetails, detailsHref, index = 0 }) {
           <span className="text-[11px] uppercase tracking-[0.22em] text-[#D8BA82]">
             Net Weight
           </span>
-          <span className="font-display text-2xl sm:text-3xl tracking-wide text-[#FAF6ED]">
+          <span className="font-numeric text-2xl sm:text-3xl tracking-wide text-[#FAF6ED]">
             {pack.weight}
           </span>
         </div>

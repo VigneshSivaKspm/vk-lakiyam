@@ -256,7 +256,7 @@ export default function Navjeevan() {
                         {activePack.palette.label}
                       </p>
                       <h3 className="mt-1 font-display text-3xl text-[#123E32]">
-                        {activePack.name} — {activePack.weight}
+                        {activePack.name} — <span className="font-numeric">{activePack.weight}</span>
                       </h3>
                     </div>
                     <img
@@ -329,7 +329,7 @@ export default function Navjeevan() {
                 delay={idx * 0.08}
                 className="border border-[#BF9959]/30 bg-[#082D22]/60 p-7"
               >
-                <span className="text-[11px] uppercase tracking-[0.22em] text-[#BF9959]">
+                <span className="font-numeric text-xs uppercase tracking-[0.22em] text-[#BF9959]">
                   0{idx + 1}
                 </span>
                 <h3 className="mt-3 font-display text-2xl text-[#D8BA82]">

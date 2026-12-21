@@ -22,8 +22,9 @@
   --text-muted-light: rgba(250, 246, 237, 0.74);
 
   /* Typography */
-  --font-display: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
-  --font-sans: 'Manrope', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Cormorant Garamond', 'Lora', Georgia, serif;
+  --font-numeric: 'Lora', 'Poppins', Georgia, serif;
+  --font-sans: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
   /* Spacing & Layout */
   --container-max: 1360px;

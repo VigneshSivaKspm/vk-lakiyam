@@ -23,7 +23,9 @@ export default function NotFound() {
 
         <div className="vk-container relative z-10 text-center max-w-2xl">
           <Compass className="h-9 w-9 text-[#BF9959] mx-auto mb-5" aria-hidden="true" />
-          <p className="eyebrow-gold">Error 404</p>
+          <p className="eyebrow-gold">
+            Error <span className="font-numeric">404</span>
+          </p>
           <h1 className="mt-3 heading-hero text-[#FAF6ED]">Page Not Found</h1>
           <GoldHairline className="mx-auto my-8 w-36" />
           <p className="text-base sm:text-lg leading-relaxed text-[#FAF6ED]/80">

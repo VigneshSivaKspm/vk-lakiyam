@@ -78,7 +78,7 @@ export function GalleryLightbox({ items, activeIndex, onClose, onChangeIndex }) 
             onClick={(e) => e.stopPropagation()}
           >
             <div>
-              <p className="text-[11px] uppercase tracking-[0.22em] text-[#BF9959]">
+              <p className="font-numeric text-xs uppercase tracking-[0.22em] text-[#BF9959]">
                 {String(activeIndex + 1).padStart(2, '0')} / {String(items.length).padStart(2, '0')}
               </p>
               <p className="font-display text-xl sm:text-2xl mt-0.5">{activeItem.title}</p>

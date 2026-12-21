@@ -158,7 +158,8 @@ export default function ProductPacks() {
                 >
                   <EditorialReveal>
                     <p className={`text-xs font-semibold uppercase tracking-[0.24em] ${theme.eyebrow}`}>
-                      Pack Format 0{idx + 1} • Net Weight {pack.weight}
+                      Pack Format <span className="font-numeric">0{idx + 1}</span> • Net Weight{' '}
+                      <span className="font-numeric lowercase">{pack.weight}</span>
                     </p>
                     <h2 className={`mt-3 heading-section ${theme.heading}`}>
                       {pack.name}

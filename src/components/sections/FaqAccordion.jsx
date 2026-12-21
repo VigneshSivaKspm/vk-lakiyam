@@ -40,7 +40,7 @@ export function FaqAccordion({ items, variant = 'light', defaultOpenIndex = 0 })
                 }`}
               >
                 <span className="flex items-baseline gap-4 pr-2">
-                  <span className="text-[11px] font-medium tracking-[0.2em] text-[#BF9959] tabular-nums">
+                  <span className="font-numeric text-xs sm:text-sm font-medium tracking-[0.18em] text-[#BF9959]">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <span className="font-display text-xl sm:text-2xl leading-snug">

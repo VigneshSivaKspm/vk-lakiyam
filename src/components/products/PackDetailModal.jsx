@@ -74,7 +74,7 @@ export function PackDetailModal({ pack, onClose }) {
                   <p className="text-[11px] uppercase tracking-[0.22em] text-[#D8BA82]">
                     {pack.palette.label}
                   </p>
-                  <p className="font-display text-3xl text-[#FAF6ED] mt-1">
+                  <p className="font-numeric text-3xl text-[#FAF6ED] mt-1">
                     {pack.weight}
                   </p>
                 </div>
@@ -88,7 +88,8 @@ export function PackDetailModal({ pack, onClose }) {
                     id="pack-modal-title"
                     className="mt-2 font-display text-3xl sm:text-4xl text-[#123E32]"
                   >
-                    NAVJEEVAN — {pack.name} ({pack.weight})
+                    NAVJEEVAN — {pack.name}{' '}
+                    <span className="font-numeric">({pack.weight})</span>
                   </h2>
                   <p className="mt-3 text-sm leading-relaxed text-[#122820]/80">
                     {pack.factualSummary}
