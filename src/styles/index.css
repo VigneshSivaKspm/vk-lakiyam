@@ -1,0 +1,195 @@
+@import './tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-deep-emerald);
+    color: var(--text-dark);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-soft-ivory);
+    color: var(--text-dark);
+    font-family: var(--font-sans);
+    line-height: 1.7;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: -0.015em;
+  }
+
+  ::selection {
+    background-color: rgba(191, 153, 89, 0.28);
+    color: var(--color-deep-emerald);
+  }
+}
+
+/* Editorial Typography Scales */
+.heading-hero {
+  font-family: var(--font-display);
+  font-size: clamp(3.1rem, 7.2vw, 6.75rem);
+  line-height: 0.96;
+  letter-spacing: 0.04em;
+  font-weight: 500;
+}
+
+.heading-section {
+  font-family: var(--font-display);
+  font-size: clamp(2.15rem, 4.2vw, 3.85rem);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+}
+
+.heading-sub {
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 2.5vw, 2.25rem);
+  line-height: 1.18;
+}
+
+.eyebrow-gold {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--color-antique-gold);
+}
+
+/* Subtle Natural Grain Overlay */
+.texture-grain {
+  background-image: radial-gradient(rgba(191, 153, 89, 0.06) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Editorial Container */
+.vk-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1.25rem, 4vw, 3.5rem);
+  padding-right: clamp(1.25rem, 4vw, 3.5rem);
+}
+
+/* Custom Ornamental Hairline */
+.gold-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(191, 153, 89, 0) 0%,
+    rgba(191, 153, 89, 0.68) 50%,
+    rgba(191, 153, 89, 0) 100%
+  );
+}
+
+.gold-rule-left {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(191, 153, 89, 0.8) 0%,
+    rgba(191, 153, 89, 0.15) 75%,
+    rgba(191, 153, 89, 0) 100%
+  );
+}
+
+/* Ambient Botanical Float Keyframes (GPU transform + opacity only) */
+@keyframes botanicalDrift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(12px, -16px, 0) rotate(2.5deg);
+  }
+}
+
+@keyframes goldParticleFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate3d(0, -24px, 0) scale(1.18);
+    opacity: 0.65;
+  }
+}
+
+@keyframes leafShadowSway {
+  0%,
+  100% {
+    transform: translate3d(-1%, 0, 0) rotate(-1.5deg) scale(1.03);
+  }
+  50% {
+    transform: translate3d(1.5%, -1%, 0) rotate(1.5deg) scale(1.06);
+  }
+}
+
+.animate-botanical-drift {
+  animation: botanicalDrift 14s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-gold-particle {
+  animation: goldParticleFloat 8s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-leaf-sway {
+  animation: leafShadowSway 18s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Swiper Luxury Overrides */
+.vk-swiper .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background: rgba(191, 153, 89, 0.4);
+  opacity: 1;
+  transition: width 0.35s var(--ease-luxury), background-color 0.35s ease;
+}
+
+.vk-swiper .swiper-pagination-bullet-active {
+  width: 28px;
+  border-radius: 999px;
+  background: var(--color-antique-gold);
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-botanical-drift,
+  .animate-gold-particle,
+  .animate-leaf-sway {
+    animation: none !important;
+  }
+}
+
+/* Focus Accessibility Ring */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-antique-gold);
+  outline-offset: 3px;
+}

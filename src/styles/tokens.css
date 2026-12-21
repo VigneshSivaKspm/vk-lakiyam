@@ -1,0 +1,42 @@
+:root {
+  /* Brand Palette */
+  --color-forest-green: #123e32;
+  --color-deep-emerald: #082d22;
+  --color-antique-gold: #bf9959;
+  --color-gold-light: #d8ba82;
+  --color-gold-muted: #9d7b43;
+  --color-soft-ivory: #faf6ed;
+  --color-warm-ivory: #f3ecdc;
+  --color-herbal-green: #64834f;
+  --color-earth-brown: #493021;
+  --color-pure-white: #ffffff;
+
+  /* Semantic Surfaces & Text */
+  --surface-primary: var(--color-soft-ivory);
+  --surface-dark: var(--color-deep-emerald);
+  --surface-forest: var(--color-forest-green);
+  --surface-earth: var(--color-earth-brown);
+  --text-dark: #122820;
+  --text-muted-dark: rgba(18, 40, 32, 0.72);
+  --text-light: var(--color-soft-ivory);
+  --text-muted-light: rgba(250, 246, 237, 0.74);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --font-sans: 'Manrope', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1360px;
+  --nav-height: 82px;
+
+  /* Borders & Elevations */
+  --border-gold-subtle: 1px solid rgba(191, 153, 89, 0.28);
+  --border-gold-strong: 1px solid rgba(191, 153, 89, 0.62);
+  --border-dark-subtle: 1px solid rgba(18, 62, 50, 0.14);
+  --shadow-editorial: 0 24px 60px -20px rgba(8, 45, 34, 0.18);
+  --shadow-dark: 0 28px 64px -20px rgba(0, 0, 0, 0.45);
+
+  /* Motion Timing */
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-reveal: 0.85s;
+}
