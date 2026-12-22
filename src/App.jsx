@@ -6,6 +6,7 @@ import { Layout } from '@/components/layout/Layout';
 import { BrandLoader } from '@/components/common/BrandLoader';
 import { PageTransition } from '@/components/common/PageTransition';
 import { BrandChatWidget } from '@/components/common/BrandChatWidget';
+import { InstallAppButton } from '@/components/common/InstallAppButton';
 
 const routeImporters = {
   Home: () => import('@/pages/Home'),
@@ -105,6 +106,7 @@ export default function App() {
           <AnimatedRoutes />
         </Layout>
         <BrandChatWidget />
+        <InstallAppButton />
       </BrowserRouter>
     </HelmetProvider>
   );

@@ -51,6 +51,7 @@ export default defineConfig(({ mode }) => {
       react(),
       VitePWA({
         registerType: 'autoUpdate',
+        devOptions: { enabled: true },
         includeAssets: [
           'favicon.svg',
           'images/branding/apple-touch-icon.png',
