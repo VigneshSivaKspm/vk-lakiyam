@@ -5,6 +5,7 @@ import { HelmetProvider } from 'react-helmet-async';
 import { Layout } from '@/components/layout/Layout';
 import { BrandLoader } from '@/components/common/BrandLoader';
 import { PageTransition } from '@/components/common/PageTransition';
+import { BrandChatWidget } from '@/components/common/BrandChatWidget';
 
 const routeImporters = {
   Home: () => import('@/pages/Home'),
@@ -103,6 +104,7 @@ export default function App() {
         <Layout>
           <AnimatedRoutes />
         </Layout>
+        <BrandChatWidget />
       </BrowserRouter>
     </HelmetProvider>
   );
